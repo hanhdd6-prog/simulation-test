@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Custom Neo-brutalist / Bold Typography helper classes */
+.neo-border {
+  border: 3px solid #0f172a;
+}
+
+.neo-border-lg {
+  border: 4px solid #0f172a;
+}
+
+.neo-shadow {
+  box-shadow: 4px 4px 0px 0px #0f172a;
+}
+
+.neo-shadow-sm {
+  box-shadow: 2px 2px 0px 0px #0f172a;
+}
+
+.neo-shadow-lg {
+  box-shadow: 6px 6px 0px 0px #0f172a;
+}
+
